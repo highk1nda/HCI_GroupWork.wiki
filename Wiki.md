@@ -1,0 +1,432 @@
+8.11.2026:
+
+Roles decision (By group):
+
+Before we started we had to decide on our roles which we did in a meeting.
+Our decision was mostly choosen by random. We spinned wheel of names.
+After each one got their roles, we could swap them, if someone wanted to.
+
+The roles are:
+
+- Thobeka -  Research lead
+- Nauris - Design lead
+- Anton - Implementation lead
+- Daniel - Evaluation lead
+- Zura - Documentation lead
+
+We discussed what does word 'lead'. Our first thoughts were that it should do all the work on his own.
+But after discussion, we concluded that it means to be a person who is responsible for the section which he is choosen in.
+By that it means it should assign tasks for each project member what to do and until when to do it, rather than doing all category alone.
+
+Lastly, we had to decide who is going to be the project manager and to make it fair, we made voting.
+Each member voted for a person who will be manager for this project and the result was that Nauris won.
+He is going to be the project manager for this project.'
+
+First draft:
+
+To make the first draft, we had to decide on what function/buttons there will be for our program.
+We had a meeting together, 4 of us, Anton was not available that day. We discussed and decided on the program functions:
+
+Functions/buttons/workspace:
+
+- 3d workspace
+- given models
+- add mouse and keyboard for start
+- microphone option, webcam option
+- choice option of the input
+- different colors for models
+- option make bigger or smaller models (stretch them)
+- undo
+- redo
+- save
+- can rotate models, workspace
+- record of past actions
+- can zoom in and out
+
+Once we concluded on the functions, we decided that one of us is going to draw/sketch the first draft.
+Nauris volunteered to make the drawing. He used paint application to make the first draft (Our draft without AI.png). 
+Afterwards with help of AI he made better drawing/picture of our program (Our draft wirh AI.png) which actually might look like our final product.
+It shows functions, buttons and workspace better and more viewable.
+
+Next week: Research and design the program
+Improvements: We have to start working as a team
+
+Logged by: Nauris
+
+15.11.2026:
+
+Homework done:
+Nauris
+Daniel
+Thobeka
+Zura
+Anton
+
+
+Research:
+
+Most of the research part was done by Thobeka and she gave tasks to other team mates (Related work, Existing products, Standards, Potential User Interview, Requirements +acceptance criteria)
+
+Daniel added information about Microsoft Dynamics 365 Layout (HoloLens) in existing products, one more standard -  Usability and in requirements +acceptance criteria added Feedback and visibility.
+
+Nauris added information about Shapr3D in existing products and one more standard - Interaction and feedback. 
+
+Anton added information about Spline V2 and Blender MCP in existing products
+
+Zura added information about Gravity Sketch in existing products
+
+We all did interviews with potential users and wrote summary of the interviews
+
+Design:
+
+Nauris as design leader divided the group into 3 small ones. 
+1st group: Daniel and Zura had job to design how would accessibility settings look like (page and the changeable settings), the only contrubutor was Daniel (seen bellow) - Zura will have more work in implementation
+2nd group: Thobeka and Anton had job to design program start page and had to reasearch colour and button size for most user-friendly environment, both gave different versions of the start screen (start_screen.pdf) (versions_start_page.pdf)
+3rd group: Nauris had to make more detailed drawings about what each function does, find 2 more alternatives how could the program look like and if needed help others. Nauris made a seperate pdf document for the designs and functionality (Functionality_alternatives.pdf) 
+
+After seeing alternatives we decided to stick with our original version from first draft (as it was simplier and more new user-friendly)
+
+AI made (Accessibility) (Made by Daniel):
+┌─────────────────────────────────────────────────────────┐
+│ ⚙ Accessibility settings                    [Close ✕]   │
+├─────────────────────────────────────────────────────────┤
+│ INPUT METHODS                                           │
+│  Mouse + keyboard   [ always on ]                       │
+│  Voice              [ON / off]   Mode: (•)Push-to-talk  │
+│                                        ( )Always listen │
+│  Hand gestures      [ON / off]                          │
+│                                                         │
+│ VOICE                                                   │
+│  Language / accent  [English (UK) ▾]                    │
+│  Mic sensitivity    [──────●───]                        │
+│  Show what I said   [ON / off]                          │
+│                                                         │
+│ GESTURES                                                │
+│  Dominant hand      (•)Right ( )Left ( )Either          │
+│  Selection method   (•)Pinch ( )Point + hold (dwell)    │
+│  Dwell time         [──●───────] 1.0 s                  │
+│  Smoothing          [─────●────]                        │
+│  Seated / small range  [on / OFF]                       │
+│                                                         │
+│ DISPLAY                                                 │
+│  Text size          [A−] 100% [A+]                      │
+│  High contrast      [on / OFF]                          │
+│  Colour-blind safe palette [on / OFF]                   │
+│  Reduce motion      [on / OFF]                          │
+│                                                         │
+│ FEEDBACK & SAFETY                                       │
+│  Confirm before    (•)Delete only ( )All ( )None        │
+│  Sound cues         [on / OFF]                          │
+│  Command hints      [ON / off]                          │
+│                                                         │
+│ COMFORT                                                 │
+│  Rest reminder      every [10] min  [ON / off]          │
+│                                                         │
+│ PRIVACY                                                 │
+│  Camera/mic indicator  [ always on, cannot be hidden ]  │
+│  Show camera preview   [on / OFF]                       │
+│                                                         │
+│           [Reset to defaults]      [Save]               │
+└─────────────────────────────────────────────────────────┘
+Normal:
+┌──────────────────────────────────────┐
+│ [⚙] 🎤 📷 (indicator)                │
+│                                      │
+│          Camera view                 │
+│                                      │
+│ Heard: "move the sofa"               │
+└──────────────────────────────────────┘
+Rest reminder:
+│ ┌──────────────────────────────────┐ │
+│ │ 💪                               | |
+| |  You've been gesturing 10 min.   │ │
+│ │ Scene saved. [Pause] [Snooze 5m] │ │
+│ └──────────────────────────────────┘ │
+
+
+
+Logged by Nauris
+
+16.11.2026:
+
+1. Existing product research
+Researched Gravity Sketch as an additional existing product for our project. Examined its main
+strengths and weaknesses, particularly its direct manipulation approach and reliance on VR
+hardware. Considered how similar interaction methods could be adapted to our webcam-based
+gesture system.
+
+2. User research
+Reviewed the existing potential-user interview questions and prepared an interview draft for a
+beginner-level user. Focused on understanding how users interact with 3D objects, their
+preferences regarding voice and gestures, and potential concerns about accuracy, privacy and
+fatigue.
+
+3. Design research and coordination
+Reviewed the existing design work in the HCI Wiki, including the accessibility settings, voice
+and gesture controls, visual feedback and privacy indicators. Identified possible areas for further
+contribution, particularly interaction feedback and error handling.
+
+Logged by Zura
+
+
+16.11.2026:
+
+I have drafted a demo version of the app. It can do all of the basic 3D editor functions
+mentioned in the plan: save/undo/redo, a set of given models, picking colors for the
+models, and choosing the way of input (e.g. mouse & keyboard, mic only, cam only, or
+mic and cam mode). In addition, it has a rotatable and zoomable 3D workspace with
+objects that can be rotated and resized, and a visible record of past actions with revert
+to a specific action possibility.
+
+The demo is a web application that runs on JS, with Three.js for 3D object rendering. The
+scene is saved in a JSON file (for now, this still needs to be improved). Ideally, the scene
+should be saved in a format that works with other 3D editors.
+
+That took most of the past two weeks. While developing, I also did some preliminary
+research on alternative products, mainly Spline V2 and Blender MCP. Both are fairly
+popular, but they take different approaches. Spline V2's AI features are behind a paywall,
+while Blender MCP is open source and can also run on a self-hosted AI.
+
+
+Logged by Anton
+
+16.11.2026:
+
+We had a meeting where we from all designs, research made slides and we together dicided that we are still gonna use our first draft as our main design.
+And the start menu has been decided aswell.
+
+Next week: Implement the program (fully) and test it by ourseleves. 
+Improvements: Still focus on teamwork as it is our biggest problem right now.
+
+Logged by Nauris
+
+28.11.2026:
+
+Implementation
+
+Worked on the gesture controls for the 3D workspace. So far the following gestures are defined:
+
+Scale the object: both hands pinching, moving them apart makes the object bigger and moving them together makes it smaller.
+Rotate the camera: closed fist + move (this one still needs to be fixed).
+Move the selected object: pinch (thumb + index finger).
+
+Evaluation
+Created the evaluation questions and the forms for collecting feedback. Interviewed one user.
+
+Logged by Daniel
+
+
+30.11.2026:
+
+1. Implementation (geometry editing)
+Added an "Edit shape" mode to the 3D editor so objects are no longer limited to the hardcoded
+shapes. Select an object and press Tab (or right-click -> Edit shape) to see its points. Points
+can be clicked (Shift+click for more, A for all) and moved, rotated or scaled with the gizmo.
+"Soft drag" (O) makes nearby points follow with a smooth falloff, so a cube can be bent into a
+rounded shape instead of only stretched. Edges can be switched between Sharp, Auto and Smooth.
+Every change is one undo step (same dispatcher/command system as the rest of the app) and
+edited shapes are saved with the scene. Merged into main as pull request #2.
+
+2. Testing
+Tested the edit mode on all six shapes (move, soft drag, edges, undo/redo, save and reload,
+copy/paste). Also tested the hand gestures and noticed that the gesture notes and the code
+differ slightly (selecting by pointing is not implemented yet, orbit uses fist + open hand).
+
+3. Next steps
+Connect edit mode to the hand gestures (pinch moves the selected points) and allow clicking
+an edge to select it.
+
+
+Logged by Zura
+
+1. What
+voice.js now uses Chrome's on-device speech recognition instead of the cloud version.
+
+2. Why
+Privacy: audio no longer goes to Google, and nothing is recorded or saved.
+
+3. Details
+- Uses processLocally; checks the language pack and downloads it once if needed
+- Never falls back to the cloud. If on-device isn't possible, it reports an error
+- Needs Chrome 139+. On older browsers the mic is hidden
+- Same exports as before, so chatPanel.js and inputMode.js are unchanged
+- Optional clip saving exists behind CLIP_MODE (default off)
+
+4. Tested
+- Works with Wi-Fi off (confirms on-device)
+- Spoken phrase appears as a bubble in the chat panel and is passed to runAI()
+- Not tested: AI replies (LM Studio wasn't running on my machine)
+Logged by Thobeka
+
+
+02.12.2026:
+
+1. Implementation
+With help of AI I implemented 3 things. 
+
+1.1. 
+First thing which I had to do is to have another way to use camera. For example if you didn't vhave camera on your PC, you could use your phone.
+The way we wanted to do that is was using Vdo.Ninja website. There you can choose to have a meeting, share screen, webcam/camera. 
+I focused on camera sharing. What the user has to do is that open the wbsite select camera sharing and the copy and paste the view link into program.
+
+How it works?
+Our program uses official VDO.Ninja Software Development Kit loaded from jsDelivr (an online service that hosts JavaScript libraries). Internet (WiFi) is needed to recieve and send information from camera to program.
+
+1.2
+Second I needed to create CTRL select object/s, aswell I added some keybinds to do fucntions, for example, default copy and paste. 
+To do that I had to make new functions for each key bind and whenever object is selected you can use keybinds to copy it, cut it etc, aswell while holding ctrl you can mutli select objects and then do anything with them together, if you change something every selected object changes
+
+1.3
+Lastly I needed to make a function that can group and ungroup objects. And for that I decided to make a new UI.
+In the new UI there are options to copy, paste, cut, group and ungroup objects, I added rename button aswell, which later on we hope to implement.
+To group objects first have to sleect them then press right clink and then select group if you want to ungroup then first few steps and last step is that you should press ungroup button.
+
+2. Evaluation
+To have an opinion on our program, I asked my classmate to test our program. And afterwards he completed a form where he rated the program.
+As well, I asked him to specificly do tasks to test the accuracy of inputs. Every task was done 3 times. Then afterwards I gave hime time to play with the program.
+
+
+3. Things to fix
+Settings to change the gestures.
+Movement of the camera.
+
+4. Things to add
+Pop up to take a rest after doing a lot of work.
+
+Logged by Nauris
+
+
+Group:
+
+Implementation:
+
+These past 2 weeks we worked on implementation. Anton as a leader decided the tasks and then afterwards everyone had to choose which one to do and complete it.
+
+The tasks were:
+
+Person 1: Camera + multi-object editing
+VDO.Ninja: phone as a wireless camera (for ppl that want to use their phone as a camera, its free low latency)
+Shift select: several objects selected and highlighted at once
+Object grouping: Group / Ungroup as an undoable command (probably need new UI components for these buttons, right click might be good)
+
+Person 2: Hands
+basically think what gestures can actually help and how to make it seamless
+Better detection: smoothing, confidence thresholds, light and distance tests
+Gestures: tune/adjust the recorded poses(hand positions)
+What gestures can do: pinch to grab and move a shape, two hands to scale, open hand to release, hand cursor in the scene (just think what else can gestures do and how it can actually help)
+
+Person 3: AI (Anton preferably)
+Read the scene: test the text snapshot (json file thing) with the real model, later a screenshot for a improved model
+Self-hosted vs subscription API, one app that can talk to LM Studio or a Claude API, I did try it once on my other project it's possible to use your subscription with out paying extra on credits. + that might run faster than using selfhosted LLM
+Would be cool to choose a good perfomance LM if you pay
+
+Person 4: Mic + colors, AI (Whisper)
+Chrome Web Speech, live: user talks -> stops -> final phrase goes to llm (depends on Person 3, so for now just save it in mp3 maybe)
+Option 1: Chrome on-device recognition via chome build in feature
+Option 2: Whisper.cpp + VAD (recording cut into pieces, each sent to Whisper) downside takes PC GPU but accurate.
+
+Person 5: Geometry editing
+Edit polygons / edges: select vertices or edges and move them, as undoable commands
+Edge smoothness: sharp vs soft edges (flat / smooth shading, crease angle)
+
+
+After decission these were the roles:
+person 1 Nauris 
+person 2 Daniel 
+person 3 Anton 
+person 4 Thobeka 
+person 5 Zura
+
+We had a meeting before implementing these parts to discuss in detail how it should look like. 
+And also to ask questions if something was not understandable.
+After the meeting everyone implemented their parts.
+
+There were some bugs while testing but they were sorted out.
+
+First tests with users (friends):
+
+Zura, Nauris and Daniel gave the program to friends to test them out. Afterwards they gave them a form which was created by Daniel to rate our program in different categories.
+
+Nauris also checked accuracy by given user tasks (place a cube) for each inpuit, and the tasks were done 3 times with each input. 
+
+These results were put in 2nd presentation of our project.
+
+Next week: Fix bugs and add small features which were discussed in previous meetings, evaluation part.
+Improvements: Not to overwork ourseleves so we have rest aswell.
+
+Logged by Nauris
+
+
+11.12.2026
+
+Ran the final user test with one participant (friend), completing all four tasks using the four input methods: M+K (mouse and keyboard), Mic (voice only), Both (voice + hands), and Cam (hands only).
+Recorded task completion times, recognition errors, user errors, undos, accuracy (/20) and tiredness (1–10). The results are documented.
+Found that the voice command "rotate" only rotates objects around the vertical axis and cannot tilt them. As a result, the bare tree's branches could not be tilted using voice-only input, which affected the accuracy of the final task.
+
+Logged by Zura
+
+12.12.2026.
+
+Now we needed to do evaluation part. Daniel was the lead of this category. He made 3 simple tasks and with help with Nauris he made 3 more tasks for users to do while testing the program.
+Our tasks: 1. place an object; 2. Resize object; 3. Change colour of the object; 4. Make tree1 (seen in image: tree1); 5. Make tree2 (seen in image: tree2); 6. Make tree3 (seen in image: tree3)
+Each task is done by all inputs: keyboard $ mouse, microphone, camera, microphone + camera
+Daniel and Nauris both decided on the measurements to grade our program. They are: 1. task time; 2. number of errors and undos; 3. how closely the result matches a target scene; 4. tiredness rated 1–10 after each condition
+Daniel created a form which we give to testers/users and they leave their grade and feedback about our program.
+
+The tests started and everyone from group gave atleast to one person our program to test it. We gave the users the tasks and while they did them we measured given measurements.
+
+We made the last presentation and started to write documentation.
+
+Next week: Complete the documentation and send the project to lecturer
+Improvements: None
+
+Logged by Nauris
+
+15.12.2026
+
+Created the main document for the final report: title page, table of contents, introduction and conclusion. Moved it to Google Docs so everyone can add their own section.
+Checked the report and the presentation slides before the final presentation.
+Checked all graphs against our data so the numbers in the presentation are correct.
+Prepared a speech for the final presentation, following the lecturer's tips: what the project is and who it is for, how we tested, results, analysis, and link to HCI theory (Bolt multimodality, "gorilla arm" fatigue, ISO 9241-11).
+Final presentation was held.
+
+Next week: Finish the report and send the project to the lecturer.
+Improvements: None
+
+Logged by Zura
+
+17.12.2026
+
+Created and managed the tables with the data from evaluation.
+Wrote the Evaluation section of the report and the accessibility section in Design.
+Worked on the slides and created the graphs.
+Tested the program with a computer science student.
+
+Logged by Daniel
+
+17.12.2026
+
+Managed and overviewed if everything was right with the report document.
+Helped Zura decide how we should split the job writing the report.
+Managed Design part in the report.
+With help of others created the final presentation.
+Created the graphs of each meassurement for the presentation and the average meassurements.
+Wrote my part in Design part in the report (3.1, 3.2) and introduction of design part. 
+Wrote conclusions in 3.4 about the accessibility
+
+Logged by Nauris
+
+
+17.12.2026
+
+We had last meeting, Nauris with Zura told everyone how we are gonna write the report.
+Zura's and Nauris's plan was that each category where person was the lead, should write that part and if there were parts which others did, they should inform them to do that part.
+Zura created the document and with help of Nauris managaged it. Aswell as if needed fixed wordings.
+Nauris created video which shows how our program works.
+Thobeka wrote Research part, Nauris Design part, Daniel wrote Evaluation part and 3.4 in Design, Anton wrote Implementation part
+When everyone completed their part in report, the report, code and video was sent to Lecturer.
+
+Thobeka started to write 200 word abstract for our program for UG conference.
+
+Next week/steps: Send in our project to lecture and to conference
+Improvements: None
